@@ -1,0 +1,38 @@
+{
+  "name": "wealth-life",
+  "version": "1.0.0",
+  "description": "财富人生 - 一款深度模拟现代经济社会与人生发展的沙盒游戏",
+  "main": "index.html",
+  "scripts": {
+    "start": "set PATH=C:\\Program Files\\nodejs;%PATH% && electron .",
+    "build": "set PATH=C:\\Program Files\\nodejs;%PATH% && electron-builder",
+    "dev": "set PATH=C:\\Program Files\\nodejs;%PATH% && electronmon ."
+  },
+  "keywords": ["simulation", "business", "life", "economy", "wealth"],
+  "author": "WealthLife Team",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1",
+    "electronmon": "^2.0.2"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.0"
+  },
+  "build": {
+    "appId": "com.wealthlife.game",
+    "productName": "财富人生",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg"
+    },
+    "linux": {
+      "target": "deb"
+    }
+  }
+}
